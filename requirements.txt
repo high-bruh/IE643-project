@@ -1,0 +1,15 @@
+torch
+torchaudio
+transformers
+diffusers
+accelerate
+streamlit
+ffmpeg-python
+gradio
+liaon_clap
+torchvision
+diffusers
+transformers
+accelerate
+datasets
+ffmpeg-python

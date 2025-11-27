@@ -1,0 +1,14 @@
+/a2v-model.pt
+/audio_to_t2v_wrapper.pt
+/code demo.mp4
+/Code Walkthrough_IE643.mp4
+/inetnsive assesment ppt.pptx
+/temp_audio.wav
+/venv
+/__pycache__
+*.pt
+*.pptx
+*.mp4
+*.wav
+*.log
+*.ppt
